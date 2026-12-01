@@ -8,6 +8,10 @@ No JavaScript. Raw CSS.
 
 13 KB minified.
 
+[Website](https://puruscss.kaufmann.dev/) ·
+[Demo](https://puruscss.kaufmann.dev/demo) ·
+[Starter site](https://puruscss.kaufmann.dev/starter-site)
+
 ## Get Started
 
 Purus CSS is one complete plain-CSS framework with semantic element styles,
@@ -25,11 +29,6 @@ Use the minified build from JSDelivr:
 />
 ```
 
-## [Website](https://puruscss.kaufmann.dev/)
-
-- [Demo](https://puruscss.kaufmann.dev/demo)
-- [Starter site](https://puruscss.kaufmann.dev/starter-site)
-
 ## Key Features
 
 - Includes modern normalization and minimalist defaults for typography, forms,
@@ -39,7 +38,6 @@ Use the minified build from JSDelivr:
 - Dark mode follows the system preference by default
 - Utilities load last so they consistently override framework defaults
 - Visible keyboard focus and reduced-motion support
-- No JavaScript. Raw CSS.
 
 ## Usage
 
@@ -65,25 +63,21 @@ Use `.button` when a link should look like a button. Use
 
 ## Core Class Reference
 
-- Layout: `.container`, `.container-fluid`, `.fill-vertical-space`,
-  `.list-none`
-- Accessibility and visibility: `.visually-hidden`, `.visible`, `.invisible`
-- Form states: `.is-error`, `.is-valid`
-- Sizing: `.h-25`, `.h-50`, `.h-75`, `.h-100`, `.h-auto`, `.h-content`,
-  `.w-25`, `.w-50`, `.w-75`, `.w-100`, `.w-auto`, `.w-content`
-- Spacing: `.p`, `.px`, `.py`, `.pl`, `.pr`, `.pt`, `.pb`, `.p-lg`,
-  `.px-lg`, `.py-lg`, `.pl-lg`, `.pr-lg`, `.pt-lg`, `.pb-lg`, `.p-none`,
-  `.m`, `.mx`, `.my`, `.ml`, `.mr`, `.mt`, `.mb`, `.m-lg`, `.mx-lg`,
-  `.my-lg`, `.ml-lg`, `.mr-lg`, `.mt-lg`, `.mb-lg`, `.m-none`, `.m-auto`
-- Navigation spacing: `.p-nav`, `.p-nav-lg`
-- Color: `.color-*`, `.bg-*`
-- Text and alignment: `.text-center`, `.text-left`, `.text-right`,
-  `.align-*`
-- Decoration: `.shadow-*`, `.border*`, `.rounded-*`, `.opacity-*`
-- Layout helpers: `.float-*`, `.position-*`, edge-offset utilities
-- Display: `.d-none`, `.d-inline`, `.d-block`, `.d-contents`, `.d-list-item`,
-  `.d-inline-block`, `.d-flow-root`, `.d-table`, `.d-flex`, `.d-inline-flex`,
-  `.d-grid`, `.d-inline-grid`, `.d-inherit`, `.d-initial`, `.d-unset`
+| Group              | Classes                                                                                   |
+| ------------------ | ----------------------------------------------------------------------------------------- |
+| Layout             | `.container`, `.container-fluid`, `.fill-vertical-space`, `.list-none`                    |
+| Visibility         | `.visually-hidden`, `.visible`, `.invisible`                                              |
+| Form states        | `.is-error`, `.is-valid`                                                                  |
+| Height             | `.h-25`, `.h-50`, `.h-75`, `.h-100`, `.h-auto`, `.h-content`                              |
+| Width              | `.w-25`, `.w-50`, `.w-75`, `.w-100`, `.w-auto`, `.w-content`                              |
+| Padding            | `.p`, `.px`, `.py`, `.pl`, `.pr`, `.pt`, `.pb`, each also as `*-lg`; `.p-none`            |
+| Margin             | `.m`, `.mx`, `.my`, `.ml`, `.mr`, `.mt`, `.mb`, each also as `*-lg`; `.m-none`, `.m-auto` |
+| Navigation padding | `.p-nav`, `.p-nav-lg`                                                                     |
+| Color              | `.color-*`, `.bg-*`                                                                       |
+| Text               | `.text-center`, `.text-left`, `.text-right`, `.align-*`                                   |
+| Decoration         | `.shadow-*`, `.border*`, `.rounded-*`, `.opacity-*`                                       |
+| Position           | `.float-*`, `.position-*`, `.top-0`, `.left-10` and similar                               |
+| Display            | `.d-none`, `.d-block`, `.d-flex`, `.d-grid` and other `.d-*` values                       |
 
 See [`css/purus.css`](css/purus.css) for every utility and variable.
 
